@@ -24,7 +24,7 @@ curl -fsSL https://raw.githubusercontent.com/craigrusselltiu/god-stack/main/inst
 
 <table>
   <tr><td><a href="plugins/god-stack/skills/comment-god/SKILL.md"><b>comment-god</b></a></td><td>Remove unnecessary comments and diagnostic suppressions, and fix the underlying code at its root cause.</td></tr>
-  <tr><td><a href="plugins/god-stack/skills/do-not-disturb/SKILL.md"><b>do-not-disturb</b></a></td><td>Run functional tests and capture apps off your desktop without stealing window focus or the cursor.</td></tr>
+  <tr><td><a href="plugins/god-stack/skills/do-not-disturb/SKILL.md"><b>do-not-disturb</b></a></td><td>Run functional tests and capture apps silently off your desktop without stealing window focus or the cursor.</td></tr>
   <tr><td><a href="plugins/god-stack/skills/gui-god/SKILL.md"><b>gui-god</b></a></td><td>Design, build and review cohesive, low-clutter graphical interfaces that feel natural to use.</td></tr>
   <tr><td><a href="plugins/god-stack/skills/readme-god/SKILL.md"><b>readme-god</b></a></td><td>Write or review a project README that a first-time user can scan in a minute and act on.</td></tr>
   <tr><td><a href="plugins/god-stack/skills/skill-god/SKILL.md"><b>skill-god</b></a></td><td>Create, improve, combine or review agent skills that stay short and general.</td></tr>
